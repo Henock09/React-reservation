@@ -1,0 +1,99 @@
+{
+  "SERVICES": [
+    {
+      "id": "spa",
+      "title": "Spa et Bien-être",
+      "short": "Détendez-vous avec nos soins spa exclusifs."
+    },
+    {
+      "id": "dining",
+      "title": "Restaurant Gastronomique",
+      "short": "Savourez une cuisine raffinée préparée par nos chefs."
+    },
+    {
+      "id": "pool",
+      "title": "Piscine & Rooftop",
+      "short": "Profitez de notre piscine chauffée et du rooftop avec vue."
+    },
+    {
+      "id": "gym",
+      "title": "Salle de Sport",
+      "short": "Restez en forme avec nos équipements modernes disponibles 24/7."
+    },
+    {
+      "id": "concierge",
+      "title": "Service de Conciergerie",
+      "short": "Laissez-nous organiser vos excursions et réservations."
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john@example.com"
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "email": "jane@example.com"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "1768909588079",
+      "date": 1768909588079,
+      "nomComplet": "Seijūrō Ackashi",
+      "numero": "+228 91997686",
+      "numeroCNI": "1234 574 57467",
+      "duree": "15",
+      "statut": "Confirmée",
+      "chambre": {
+        "id": 4,
+        "type": "Suite",
+        "prix": 200000
+      }
+    },
+    {
+      "id": "1768910649543",
+      "date": 1768910649543,
+      "nomComplet": "Aperiam culpa quia ",
+      "numero": "Eu nulla culpa poss",
+      "numeroCNI": "Aut omnis placeat h",
+      "duree": "Quisquam autem paria",
+      "statut": "Confirmée",
+      "chambre": {
+        "id": 4,
+        "type": "Suite",
+        "prix": 200000
+      }
+    },
+    {
+      "id": "1768910887687",
+      "date": 1768910887687,
+      "nomComplet": "Culpa quisquam in au",
+      "numero": "Autem a voluptate pr",
+      "numeroCNI": "Alias consequat Ad ",
+      "duree": "Commodi reprehenderi",
+      "statut": "Annulée",
+      "chambre": {
+        "id": 4,
+        "type": "Suite",
+        "prix": 200000
+      }
+    },
+    {
+      "id": 1768991215256,
+      "date": 1768991215256,
+      "nomComplet": "Adipisicing rerum do",
+      "numero": "Temporibus modi est",
+      "numeroCNI": "Corporis autem accus",
+      "duree": "A ut rerum consequat",
+      "statut": "En Attente",
+      "chambre": {
+        "id": 1,
+        "type": "Pièce simple",
+        "prix": 50000
+      }
+    }
+  ]
+}
